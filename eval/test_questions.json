@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q01",
+    "question": "What are the admission requirements for the MS in Computer Science?",
+    "expected_keywords": ["transcript", "recommendation", "statement", "gre"],
+    "expected_department": "cs",
+    "expected_level": "graduate",
+    "expected_doc_types": ["admissions_requirements", "program_requirements"]
+  },
+  {
+    "id": "q02",
+    "question": "What is the difference between MS CS and MCS programs at IIT?",
+    "expected_keywords": ["thesis", "project", "credit", "course"],
+    "expected_department": "cs",
+    "expected_level": "graduate",
+    "expected_doc_types": ["program_requirements"]
+  },
+  {
+    "id": "q03",
+    "question": "What are the application deadlines for graduate programs?",
+    "expected_keywords": ["deadline", "fall", "spring", "date"],
+    "expected_department": null,
+    "expected_level": "graduate",
+    "expected_doc_types": ["admissions_deadlines"]
+  },
+  {
+    "id": "q04",
+    "question": "Do I need GRE scores to apply?",
+    "expected_keywords": ["gre", "required", "optional", "waive"],
+    "expected_department": null,
+    "expected_level": "graduate",
+    "expected_doc_types": ["admissions_requirements"]
+  },
+  {
+    "id": "q05",
+    "question": "What English proficiency tests are accepted for international students?",
+    "expected_keywords": ["toefl", "ielts", "duolingo", "english"],
+    "expected_department": null,
+    "expected_level": null,
+    "expected_doc_types": ["international_admissions", "admissions_requirements"]
+  },
+  {
+    "id": "q06",
+    "question": "What courses are required for the CS program?",
+    "expected_keywords": ["cs", "course", "credit", "algorithm", "data structure"],
+    "expected_department": "cs",
+    "expected_level": null,
+    "expected_doc_types": ["course_listing", "program_requirements"]
+  },
+  {
+    "id": "q07",
+    "question": "What is the tuition for graduate programs at Illinois Tech?",
+    "expected_keywords": ["tuition", "fee", "cost", "credit", "semester"],
+    "expected_department": null,
+    "expected_level": "graduate",
+    "expected_doc_types": ["tuition_fees"]
+  },
+  {
+    "id": "q08",
+    "question": "What scholarships are available?",
+    "expected_keywords": ["scholarship", "merit", "financial", "aid"],
+    "expected_department": null,
+    "expected_level": null,
+    "expected_doc_types": ["financial_aid"]
+  },
+  {
+    "id": "q09",
+    "question": "What housing options are available for students?",
+    "expected_keywords": ["housing", "residence", "dorm", "apartment"],
+    "expected_department": null,
+    "expected_level": null,
+    "expected_doc_types": ["housing", "campus_info"]
+  },
+  {
+    "id": "q10",
+    "question": "What are the prerequisite courses for CS 331 Data Structures?",
+    "expected_keywords": ["cs 331", "prerequisite", "cs 116", "cs 201"],
+    "expected_department": "cs",
+    "expected_level": null,
+    "expected_doc_types": ["course_listing"]
+  },
+  {
+    "id": "q11",
+    "question": "How do I apply for graduate admission at IIT?",
+    "expected_keywords": ["apply", "application", "online", "portal"],
+    "expected_department": null,
+    "expected_level": "graduate",
+    "expected_doc_types": ["application_process"]
+  },
+  {
+    "id": "q12",
+    "question": "What programs does the College of Engineering offer?",
+    "expected_keywords": ["engineering", "mechanical", "electrical", "civil"],
+    "expected_department": "engineering",
+    "expected_level": null,
+    "expected_doc_types": ["college_overview", "program_requirements"]
+  },
+  {
+    "id": "q13",
+    "question": "What is the MBA program like at Stuart School of Business?",
+    "expected_keywords": ["mba", "business", "stuart"],
+    "expected_department": "business",
+    "expected_level": "graduate",
+    "expected_doc_types": ["program_requirements"]
+  },
+  {
+    "id": "q14",
+    "question": "What are the career services available at IIT?",
+    "expected_keywords": ["career", "job", "internship", "placement"],
+    "expected_department": null,
+    "expected_level": null,
+    "expected_doc_types": ["career_services", "campus_info"]
+  },
+  {
+    "id": "q15",
+    "question": "Tell me about the MS in Artificial Intelligence program",
+    "expected_keywords": ["artificial intelligence", "ai", "machine learning"],
+    "expected_department": "cs",
+    "expected_level": "graduate",
+    "expected_doc_types": ["program_requirements"]
+  },
+  {
+    "id": "q16",
+    "question": "What undergraduate programs are available in architecture?",
+    "expected_keywords": ["architecture", "bachelor", "undergraduate", "design"],
+    "expected_department": "architecture",
+    "expected_level": "undergraduate",
+    "expected_doc_types": ["program_requirements", "college_overview"]
+  },
+  {
+    "id": "q17",
+    "question": "What documents do international students need for the I-20?",
+    "expected_keywords": ["i-20", "financial", "international", "visa", "document"],
+    "expected_department": null,
+    "expected_level": null,
+    "expected_doc_types": ["international_admissions"]
+  },
+  {
+    "id": "q18",
+    "question": "What is the MS in Data Science curriculum?",
+    "expected_keywords": ["data science", "course", "credit", "statistics", "machine learning"],
+    "expected_department": "cs",
+    "expected_level": "graduate",
+    "expected_doc_types": ["program_requirements"]
+  },
+  {
+    "id": "q19",
+    "question": "What physics courses does IIT offer?",
+    "expected_keywords": ["physics", "phys", "mechanics", "quantum"],
+    "expected_department": "physics",
+    "expected_level": null,
+    "expected_doc_types": ["course_listing"]
+  },
+  {
+    "id": "q20",
+    "question": "What are the requirements for the PhD in Computer Science?",
+    "expected_keywords": ["phd", "dissertation", "qualifying", "research"],
+    "expected_department": "cs",
+    "expected_level": "graduate",
+    "expected_doc_types": ["program_requirements"]
+  }
+]

@@ -1,0 +1,51 @@
+# Virtual environment
+.venv/
+venv/
+env/
+bigdata/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Databases and FAISS Indexes (Living data should not be committed)
+data/
+
+# Logs and analytics
+logs/
+analytics_data/
+user_data/
+
+# Eval artifacts (generated)
+eval/benchmark_report.json
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Claude internal
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Legacy/Obsolete Scripts
+app/run_pipeline.py
+app/cli_chatbot.py
+
+# Additional Virtual Environments
+.bigdata/
+venv_new/

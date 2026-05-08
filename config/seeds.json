@@ -1,0 +1,377 @@
+[
+  {
+    "source_type": "course_catalog",
+    "category": "catalog_home",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/academics/course-catalog"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "catalog_root",
+    "department": "general",
+    "level": "general",
+    "url": "https://catalog.iit.edu/"
+  },
+
+  {
+    "source_type": "course_catalog",
+    "category": "courses_cs",
+    "department": "cs",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/cs/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_csp",
+    "department": "cs",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/csp/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_ece",
+    "department": "ece",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/ece/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_math",
+    "department": "math",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/math/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_phys",
+    "department": "physics",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/phys/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_chem",
+    "department": "chemistry",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/chem/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_arch",
+    "department": "architecture",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/arch/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_ie",
+    "department": "industrial_engineering",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/ie/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_mmae",
+    "department": "mechanical_engineering",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/mmae/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_che",
+    "department": "chemical_engineering",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/che/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_ce",
+    "department": "civil_engineering",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/ce/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_biol",
+    "department": "biology",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/biol/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_mgt",
+    "department": "business",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/mgt/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "courses_psyc",
+    "department": "psychology",
+    "level": "courses",
+    "url": "https://catalog.iit.edu/courses/psyc/"
+  },
+
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_cs",
+    "department": "cs",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/computing/computer-science/ms-computer-science/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_mcs",
+    "department": "cs",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/computing/computer-science/master-computer-science/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_phd_cs",
+    "department": "cs",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/computing/computer-science/phd-computer-science/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_ai",
+    "department": "cs",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/computing/computer-science/ms-artificial-intelligence/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_cybersecurity",
+    "department": "cs",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/computing/information-technology-and-management/ms-cybersecurity/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_data_science",
+    "department": "cs",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/computing/computer-science/ms-data-science/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_ece",
+    "department": "ece",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/engineering/electrical-computer-engineering/ms-electrical-engineering/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_me",
+    "department": "mechanical_engineering",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/engineering/mechanical-materials-aerospace-engineering/ms-mechanical-engineering/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_arch",
+    "department": "architecture",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/architecture/ms-architecture/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_mba",
+    "department": "business",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/business/master-business-administration/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_finance",
+    "department": "business",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/business/ms-finance/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "program_ms_analytics",
+    "department": "business",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/business/ms-analytics/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "graduate_college_computing",
+    "department": "cs",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/computing/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "graduate_college_engineering",
+    "department": "engineering",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/engineering/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "graduate_college_architecture",
+    "department": "architecture",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/architecture/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "graduate_college_business",
+    "department": "business",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/business/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "graduate_college_science",
+    "department": "science",
+    "level": "graduate",
+    "url": "https://catalog.iit.edu/graduate/colleges/science/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "undergraduate_bs_cs",
+    "department": "cs",
+    "level": "undergraduate",
+    "url": "https://catalog.iit.edu/undergraduate/colleges/computing/computer-science/bs-computer-science/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "undergraduate_bs_ece",
+    "department": "ece",
+    "level": "undergraduate",
+    "url": "https://catalog.iit.edu/undergraduate/colleges/engineering/electrical-computer-engineering/bs-electrical-engineering/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "undergraduate_college_computing",
+    "department": "cs",
+    "level": "undergraduate",
+    "url": "https://catalog.iit.edu/undergraduate/colleges/computing/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "undergraduate_college_engineering",
+    "department": "engineering",
+    "level": "undergraduate",
+    "url": "https://catalog.iit.edu/undergraduate/colleges/engineering/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "undergraduate_college_architecture",
+    "department": "architecture",
+    "level": "undergraduate",
+    "url": "https://catalog.iit.edu/undergraduate/colleges/architecture/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "undergraduate_college_business",
+    "department": "business",
+    "level": "undergraduate",
+    "url": "https://catalog.iit.edu/undergraduate/colleges/business/"
+  },
+  {
+    "source_type": "course_catalog",
+    "category": "undergraduate_college_science",
+    "department": "science",
+    "level": "undergraduate",
+    "url": "https://catalog.iit.edu/undergraduate/colleges/science/"
+  },
+
+  {
+    "source_type": "admissions_policy",
+    "category": "graduate_admission_home",
+    "department": "general",
+    "level": "graduate",
+    "url": "https://www.iit.edu/admissions-aid/graduate-admission"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "requirements_checklist",
+    "department": "general",
+    "level": "graduate",
+    "url": "https://www.iit.edu/admissions-aid/graduate-admission/domestic-students/admission-requirements-and-checklist"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "how_to_apply",
+    "department": "general",
+    "level": "graduate",
+    "url": "https://www.iit.edu/admissions-aid/graduate-admission/how-apply"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "deadlines",
+    "department": "general",
+    "level": "graduate",
+    "url": "https://www.iit.edu/admissions-aid/graduate-admission/admission-dates-and-deadlines"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "undergraduate_admission_home",
+    "department": "general",
+    "level": "undergraduate",
+    "url": "https://www.iit.edu/admissions-aid/undergraduate-admission"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "international_students",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/admissions-aid/graduate-admission/international-students"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "financial_aid",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/admissions-aid/financial-aid"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "scholarships",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/admissions-aid/financial-aid/scholarships"
+  },
+  {
+    "source_type": "admissions_policy",
+    "category": "tuition_fees",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/student-financial-services/tuition-and-fees"
+  },
+
+  {
+    "source_type": "campus_info",
+    "category": "housing",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/student-affairs/housing"
+  },
+  {
+    "source_type": "campus_info",
+    "category": "student_affairs",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/student-affairs"
+  },
+  {
+    "source_type": "campus_info",
+    "category": "about_campus",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/about/campus"
+  },
+  {
+    "source_type": "campus_info",
+    "category": "career_services",
+    "department": "general",
+    "level": "general",
+    "url": "https://www.iit.edu/career-services"
+  }
+]

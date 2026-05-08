@@ -1,0 +1,137 @@
+{
+  "university_name": "Illinois Institute of Technology",
+  "university_short": "Illinois Tech",
+  "university_abbrev": "IIT",
+  "website": "https://www.iit.edu",
+  "catalog_base": "https://catalog.iit.edu",
+  "logo_emoji": "\ud83c\udf93",
+
+  "departments": {
+    "cs": {
+      "name": "Computer Science",
+      "college": "College of Computing",
+      "keywords": ["computer science", "cs", "software", "programming", "algorithms", "machine learning", "ai", "artificial intelligence", "data science", "cybersecurity"]
+    },
+    "ece": {
+      "name": "Electrical & Computer Engineering",
+      "college": "Armour College of Engineering",
+      "keywords": ["electrical", "computer engineering", "ece", "circuits", "embedded", "signal", "vlsi"]
+    },
+    "mechanical_engineering": {
+      "name": "Mechanical, Materials & Aerospace Engineering",
+      "college": "Armour College of Engineering",
+      "keywords": ["mechanical", "aerospace", "mmae", "materials", "thermodynamics", "fluid"]
+    },
+    "chemical_engineering": {
+      "name": "Chemical & Biological Engineering",
+      "college": "Armour College of Engineering",
+      "keywords": ["chemical engineering", "biochemical", "process"]
+    },
+    "civil_engineering": {
+      "name": "Civil, Architectural & Environmental Engineering",
+      "college": "Armour College of Engineering",
+      "keywords": ["civil engineering", "structural", "geotechnical", "environmental engineering"]
+    },
+    "industrial_engineering": {
+      "name": "Industrial Technology & Management",
+      "college": "Armour College of Engineering",
+      "keywords": ["industrial engineering", "operations research", "supply chain"]
+    },
+    "architecture": {
+      "name": "Architecture",
+      "college": "College of Architecture",
+      "keywords": ["architecture", "urban", "planning", "design"]
+    },
+    "business": {
+      "name": "Stuart School of Business",
+      "college": "Stuart School of Business",
+      "keywords": ["business", "mba", "finance", "management", "accounting", "analytics", "marketing"]
+    },
+    "math": {
+      "name": "Applied Mathematics",
+      "college": "College of Science",
+      "keywords": ["mathematics", "math", "calculus", "algebra", "statistics"]
+    },
+    "physics": {
+      "name": "Physics",
+      "college": "College of Science",
+      "keywords": ["physics", "quantum", "optics"]
+    },
+    "biology": {
+      "name": "Biology",
+      "college": "College of Science",
+      "keywords": ["biology", "biochemistry", "life science"]
+    },
+    "chemistry": {
+      "name": "Chemistry",
+      "college": "College of Science",
+      "keywords": ["chemistry", "organic", "inorganic"]
+    },
+    "psychology": {
+      "name": "Psychology",
+      "college": "Lewis College of Science and Letters",
+      "keywords": ["psychology", "behavioral", "cognitive"]
+    }
+  },
+
+  "levels": ["undergraduate", "graduate", "doctoral"],
+
+  "student_types": {
+    "domestic": "U.S. Citizens & Permanent Residents",
+    "international": "International Students",
+    "transfer": "Transfer Students"
+  },
+
+  "topics": {
+    "admissions": "Admissions & Applications",
+    "programs": "Programs & Degrees",
+    "courses": "Courses & Curriculum",
+    "financial_aid": "Financial Aid & Scholarships",
+    "tuition": "Tuition & Fees",
+    "campus": "Campus Life & Housing",
+    "career": "Career Services",
+    "international": "International Student Services"
+  },
+
+  "checklist_templates": {
+    "graduate_domestic": [
+      "Submit online application",
+      "Upload official transcripts",
+      "Submit professional statement / statement of purpose",
+      "Provide 2-3 letters of recommendation",
+      "Submit GRE scores (if required by program)",
+      "Pay application fee",
+      "Check for program-specific requirements"
+    ],
+    "graduate_international": [
+      "Submit online application",
+      "Upload official transcripts (with certified translation if needed)",
+      "Submit professional statement / statement of purpose",
+      "Provide 2-3 letters of recommendation",
+      "Submit GRE scores (if required by program)",
+      "Submit English proficiency scores (TOEFL / IELTS / Duolingo)",
+      "Pay application fee",
+      "Prepare financial documents for I-20",
+      "Check for program-specific requirements"
+    ],
+    "undergraduate_domestic": [
+      "Submit Common App or Coalition App",
+      "Upload high school transcripts",
+      "Submit SAT/ACT scores (if applicable)",
+      "Write personal essay",
+      "Request letters of recommendation",
+      "Complete FAFSA for financial aid",
+      "Pay application fee or request waiver"
+    ],
+    "undergraduate_international": [
+      "Submit online application",
+      "Upload high school transcripts (with certified translation if needed)",
+      "Submit SAT/ACT scores (if applicable)",
+      "Submit English proficiency scores (TOEFL / IELTS / Duolingo)",
+      "Write personal essay",
+      "Request letters of recommendation",
+      "Prepare financial documents for I-20",
+      "Pay application fee"
+    ]
+  }
+}
